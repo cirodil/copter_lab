@@ -1829,10 +1829,10 @@ async function init(){
 let THREE,OrbitControls,RoundedBoxGeometry,RoomEnvironment,mergeGeometries;
 try{
  THREE=await import('three');
- // ({OrbitControls}=await import('three/addons/controls/OrbitControls.js'));
- // ({RoundedBoxGeometry}=await import('three/addons/geometries/RoundedBoxGeometry.js'));
- // ({RoomEnvironment}=await import('three/addons/environments/RoomEnvironment.js'));
- // ({mergeGeometries}=await import('three/addons/utils/BufferGeometryUtils.js'));
+ ({OrbitControls}=await import('./lib/OrbitControls.js'));
+ ({RoundedBoxGeometry}=await import('./lib/RoundedBoxGeometry.js'));
+ ({RoomEnvironment}=await import('./lib/RoomEnvironment.js'));
+ ({mergeGeometries}=await import('./lib/BufferGeometryUtils.js'));
 }catch(e){APP.sceneFail();return;}
 if(state.failed)return;
 try{
